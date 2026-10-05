@@ -5,9 +5,9 @@
 int main() {
     setlocale(LC_ALL, "RUS");
     double x, y, F;
-    printf("Введите значение x: ");
+    printf("Р’РІРµРґРёС‚Рµ Р·РЅР°С‡РµРЅРёРµ x: ");
     scanf("%lf", &x);
-    printf("Введите значение y: ");
+    printf("Р’РІРµРґРёС‚Рµ Р·РЅР°С‡РµРЅРёРµ y: ");
     scanf("%lf", &y);
     double chisl = x + (2.0 + y) / (x * x);
     double znam = y + 1.0 / sqrt(x * x + 10.0);
